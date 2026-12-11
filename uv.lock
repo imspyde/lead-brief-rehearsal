@@ -1,0 +1,23 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[[package]]
+name = "dagflows"
+version = "0.7.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/41/ff/24eb599147b70c7cde0da0545cb2afa8f0e539be24f710f5e73847c05096/dagflows-0.7.2.tar.gz", hash = "sha256:eb09bc788f3b6b205a7c23a9b63816203811a3e9592419ad0af768281d9ddd30", size = 100456, upload-time = "2026-11-29T18:29:24.717Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/37/5d/9e8ac76d243cd4bee4d6dbef1997f80dce994a7afc04960b06747b6cf596/dagflows-0.7.2-py3-none-any.whl", hash = "sha256:b07fbb557301fd0b1aaed79f0a6cbf8c156e5760468fbf057d84b9279daf8511", size = 64965, upload-time = "2026-11-29T18:29:23.613Z" },
+]
+
+[[package]]
+name = "lead-brief-rehearsal"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "dagflows" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "dagflows", specifier = ">=0.7.2" }]
