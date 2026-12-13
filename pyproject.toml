@@ -5,5 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "dagflows>=0.7.2",
+    "beautifulsoup4>=4.15.0",
+    "dagflows==0.7.2",
+    "httpx>=0.29.0",
+    "resend>=2.57.1",
 ]
